@@ -62,16 +62,7 @@ footer a:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; }
 
 .wrap { padding: 24px; }
 
-.masthead h1 {
-  font-family: 'Archivo', 'Arial Black', sans-serif;
-  font-stretch: 125%;
-  font-weight: 900;
-  font-size: clamp(56px, 12vw, 128px);
-  line-height: 0.85;
-  letter-spacing: -0.045em;
-  text-transform: uppercase;
-  margin: 12px 0 0 -0.03em;
-}
+.masthead h1 { margin: 0; }
 .masthead .dot { color: var(--pink); }
 .masthead .lime { color: var(--lime); }
 .lede { color: var(--dim); max-width: 62ch; margin: 14px 0 0; }
