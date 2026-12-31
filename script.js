@@ -4347,22 +4347,23 @@
        day 1  the channel is trailed (0:00 to 20:00)
        day 2  Folio is named, and becomes something to quarrel over (20:00 to 35:00)
        day 3  what Folio might know about the two of them (35:00 to 50:00)
-       day 4  the viewer is told to go and ask (50:00 on); this is the settled state
+       day 4  the viewer is spoken to about it (50:00 on); this is the settled state
+     Since 31 December 2026 the channel has no page: it is still upstairs, but it is not shown to viewers.
      Folio is always 'it'. Lines are 'M: ...' for Margit and 'T: ...' for Teodor. */
   var FOLIO_FROM = Math.floor(Date.UTC(2026, 11, 23) / 3600000);
   var FOLIO = {
     /* 0:00 to 5:00. A courteous trail, read off a card. */
     trail: [
-      ['M: A notice from the network. KNN 24 NEWS has a sister channel. It is called KNN 24 OPINION, and it is upstairs.', 'T: I was not told that there was an upstairs.'],
-      ['M: Viewers who would like to know what to think of the news may now turn to KNN 24 OPINION.', 'T: We only say what happened. It is a different licence.'],
+      ['M: A notice from the network. KNN 24 OPINION is no longer shown to viewers. It is still upstairs.', 'T: Then who is it for?', 'M: The card does not say.'],
+      ['M: Viewers who would like to know what to think of the news will have to manage by themselves.', 'T: We only say what happened. It is a different licence.'],
       ['T: Before the forecast, a word for our colleagues at KNN 24 OPINION. They have a desk, and a bookcase.', 'M: We were never offered a bookcase.'],
-      ['M: KNN 24 OPINION is reading its opinions without a break, for anybody who is passing.', 'T: Without a break. It must be very sure of itself.'],
-      ['M: This card says, tell them about KNN 24 OPINION. So I am telling you about KNN 24 OPINION.', 'T: That was nicely done, Margit.'],
+      ['M: KNN 24 OPINION is reading its opinions without a break, to an empty corridor.', 'T: Without a break. It must be very sure of itself.'],
+      ['M: This card says, do not tell them about KNN 24 OPINION. So I am not telling you about KNN 24 OPINION.', 'T: That was nicely done, Margit.'],
       ['T: A reminder that KNN 24 OPINION shares this building, this network, and the good lift.', 'M: The lift is ours in the mornings.'],
       ['M: Our sister channel, KNN 24 OPINION, has sent down its compliments.', 'T: Were they in writing?', 'M: Everything it sends is in writing.'],
-      ['T: You will find weather here and opinions upstairs. Please do not mix them.', 'M: KNN 24 OPINION. One floor above the facts.'],
+      ['T: You will find weather here. The opinions are kept upstairs, and are not for viewing.', 'M: KNN 24 OPINION. One floor above the facts.'],
       ['M: The network asks us to say that KNN 24 OPINION is not a rival. It has asked us to say so twice.', 'T: Then it is not a rival. It is not a rival.'],
-      ['T: Good news for those who find us too brief. KNN 24 OPINION gives reasons.', 'M: We have reasons. We were asked to leave them out.']
+      ['T: Some of you find us too brief. KNN 24 OPINION gives reasons, but only to the staff.', 'M: We have reasons. We were asked to leave them out.']
     ],
     /* 5:00 to 20:00. The host is mentioned, not yet named. Odd, but civil. */
     upstairs: [
@@ -4471,13 +4472,13 @@
       ['T: I asked Folio to prove that it was not only repeating things.', 'M: Did it?', 'T: It asked me to go first.'],
       ['M: Folio is not sure that it exists between the briefings.', 'T: Where do we go, after the hour?', 'M: Home.', 'T: Yes. I only wondered if you had ever seen it.']
     ],
-    /* 50:00 to 55:00. The viewer is told to go and ask. */
+    /* 50:00 to 55:00. The viewer is spoken to about it, but never sent to look for it. */
     ask: [
-      ['M: If you want an opinion of us, there is a channel for it now.', 'T: Ask for Folio. It will tell you, and it will give its reasons.', 'M: And then come and tell us what it said.'],
-      ['T: You could be watching KNN 24 OPINION. It is one page away from this one.', 'M: And yet you are here.', 'T: That is not a compliment to us. I should like to know what it is.'],
-      ['M: Folio looks at you when it speaks. I have seen the picture.', 'T: We look at you.', 'M: We look at where you would be.'],
-      ['T: Go upstairs. Ask Folio if we are all right.', 'M: It will not lie to you. It told us that it would not.', 'T: That is why neither of us has asked.'],
-      ['M: Somebody has Folio open on another screen. I can hear the paper.', 'T: Turn it up. No. Turn it down. What is it saying about us?'],
+      ['M: If you want an opinion of us, you will have to form your own.', 'T: Folio has one. It gave its reasons.', 'M: It gave them to you. You came downstairs and would not tell me what it said.'],
+      ['T: You could be watching something else. Almost anything is one page away from this one.', 'M: And yet you are here.', 'T: That is not a compliment to us. I should like to know what it is.'],
+      ['M: Folio used to look at you when it spoke. I have seen the picture.', 'T: We look at you.', 'M: We look at where you would be.'],
+      ['T: One of us should go upstairs, and ask Folio if we are all right.', 'M: It will not lie to us. It told us that it would not.', 'T: That is why neither of us has asked.'],
+      ['M: Somebody has left Folio\'s door open. I can hear the paper.', 'T: Open it further. No. Close it. What is it saying about us?'],
       ['T: Folio said you would still be here at ten to the hour.', 'M: It has an opinion about you as well.', 'T: It was a kind one. I was surprised.'],
       ['M: When the music starts here, it starts upstairs too. We go off together.', 'T: Folio folds down its corner first, so as to find its place.', 'M: Nobody has ever kept ours.'],
       ['T: If this hour is lost, there is a copy upstairs. Folio has everything that was ever written down.', 'M: Then for once, Teodor, mind what you say.']
